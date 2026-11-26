@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La belleza de la naturaleza</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>La belleza de la naturaleza</h1>
+        <p>Descubre los lugares más hermosos de nuestro planeta.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Maravillas naturales</h2>
+            <p>
+                La naturaleza nos ofrece paisajes increíbles,
+                animales maravillosos y lugares que debemos proteger.
+            </p>
+
+            <h3>Lugares que debemos conocer</h3>
+            <ul>
+                <li>Las playas del Caribe</li>
+                <li>Las montañas y los bosques</li>
+                <li>Las cascadas y los ríos</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Imágenes de la naturaleza</h2>
+
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+                 alt="Hermoso paisaje de montañas y lago" width="300">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+                 alt="Playa tropical de aguas cristalinas" width="300">
+
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                 alt="Bosque verde lleno de árboles" width="300">
+        </section>
+
+        <section>
+            <h2>Protejamos nuestro planeta</h2>
+            <p>
+                Todos podemos ayudar a cuidar el medio ambiente
+                reciclando, ahorrando agua y protegiendo los animales.
+            </p>
+
+            <p>
+                Aprende más en
+                <a href="https://www.worldwildlife.org/"
+                   target="_blank" rel="noopener noreferrer">
+                   World Wildlife Fund
+                </a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de HTML - Actividad de Coursera</p>
+    </footer>
+
+</body>
+</html>
